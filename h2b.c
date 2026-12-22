@@ -2,8 +2,8 @@
 #include "h2d.h"
 #include "d2b.h"
 
-char*	h2b(char* binary){
+char*	h2b(char* hexadecimal){
 	int decimal;
-	decimal = h2d(binary);
+	decimal = h2d(hexadecimal);
 	return d2b(decimal);
 }
