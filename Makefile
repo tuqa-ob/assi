@@ -1,5 +1,5 @@
 CC = cc
-CFLAGS = -Wall -Wextra -Wall
+CFLAGS = -Wall -Wextra -Werror
 
 NAME = p3
 
@@ -18,7 +18,7 @@ $(NAME) : $(OBJS)
 clean:
 	rm -f $(OBJS)
 
-fclean:
+fclean: clean
 	rm -f $(NAME)
 
 re: fclean all
